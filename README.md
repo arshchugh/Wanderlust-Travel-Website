@@ -12,7 +12,7 @@ Wanderlust is a responsive travel agency website created using HTML5 and CSS3. I
 - Traveler testimonials
 - Travel tips section
 - Travel inquiry form
-- Footer with social media links
+- Simple website footer
 - CSS hover effects and keyframe animations
 - Mobile-friendly responsive layout
 
@@ -49,6 +49,10 @@ Wanderlust/
 2. Open the Wanderlust folder.
 3. Open `index.html` in any web browser.
 4. Explore the website.
+
+## Live Website
+
+https://arshchugh.github.io/Wanderlust-Travel-Website/
 
 ## Author
 Created as a Web Development academic project.
